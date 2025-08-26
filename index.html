@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Banco de Dados: Fundamentos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      background-color: #f4f4f4;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    header, nav, main, section, article, aside, footer {
+      padding: 20px;
+      margin: 10px 0;
+      background: #fff;
+      border-radius: 5px;
+    }
+    nav a {
+      margin-right: 15px;
+      text-decoration: none;
+      color: #007BFF;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+    dialog {
+      padding: 20px;
+      border: none;
+      border-radius: 5px;
+      background-color: #eee;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <header>
+      <h1>Banco de Dados: Fundamentos</h1>
+      <p>Conheça os conceitos essenciais e os principais tipos de banco de dados utilizados na tecnologia.</p>
+      <nav>
+        <a href="#conceito">Conceito</a>
+        <a href="#tipos">Tipos</a>
+        <a href="#curiosidades">Curiosidades</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="conceito">
+        <h2>O que é um Banco de Dados?</h2>
+        <p>Um banco de dados é um sistema organizado para armazenar, gerenciar e recuperar informações de forma eficiente. Ele é essencial para aplicações modernas, desde sites simples até sistemas corporativos complexos.</p>
+
+        <figure>
+          <img src="https://miro.medium.com/v2/resize:fit:490/1*aoCkaO4adui6Iug88sjmHg.png" alt="Ícone ilustrativo de banco de dados">
+          <figcaption>Representação visual de um banco de dados</figcaption>
+        </figure>
+      </section>
+
+      <section id="tipos">
+        <h2>Tipos de Banco de Dados</h2>
+
+        <article>
+          <h3>Banco de Dados Relacional</h3>
+          <p>Organiza os dados em tabelas com linhas e colunas. Usa a linguagem SQL. Exemplos: MySQL, PostgreSQL, Oracle.</p>
+          <details>
+            <summary>Ver vantagens</summary>
+            <ul>
+              <li>Alta integridade dos dados</li>
+              <li>Facilidade de manutenção</li>
+              <li>Amplo suporte no mercado</li>
+            </ul>
+          </details>
+        </article>
+
+        <article>
+          <h3>Banco de Dados NoSQL</h3>
+          <p>Ideal para grandes volumes de dados não estruturados. Pode usar documentos, chave-valor, grafos, etc. Exemplos: MongoDB, Redis.</p>
+          <details>
+            <summary>Ver casos de uso</summary>
+            <ul>
+              <li>Redes sociais</li>
+              <li>Big Data</li>
+              <li>Sistemas em tempo real</li>
+            </ul>
+          </details>
+        </article>
+
+        <article>
+          <h3>Banco de Dados Hierárquico</h3>
+          <p>Estrutura os dados em forma de árvore (pai-filho). Era comum em sistemas legados.</p>
+        </article>
+      </section>
+    </main>
+
+    <aside id="curiosidades">
+      <h2>Curiosidades e Links Úteis</h2>
+      <ul>
+        <li>O SQL foi criado em 1974 e ainda é padrão na maioria dos bancos relacionais.</li>
+        <li><a href="https://www.mysql.com/" target="_blank">Site oficial do MySQL</a></li>
+        <li><a href="https://www.mongodb.com/" target="_blank">Site oficial do MongoDB</a></li>
+      </ul>
+
+      <button onclick="document.getElementById('infoDialog').showModal()">Abrir curiosidade extra</button>
+      <dialog id="infoDialog">
+        <p>Você sabia? O primeiro sistema de banco de dados relacional foi o <strong>System R</strong>, desenvolvido pela IBM nos anos 1970.</p>
+        <button onclick="document.getElementById('infoDialog').close()">Fechar</button>
+      </dialog>
+    </aside>
+
+    <footer>
+      <p>Projeto de Pesquisa e Desenvolvimento - HTML Semântico</p>
+      <p>&copy; 2025 - Desenvolvido por Lana</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
